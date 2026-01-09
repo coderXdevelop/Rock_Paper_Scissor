@@ -1,0 +1,42 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    margin-top: 50px;
+}
+.scoreboard{
+    margin-bottom: 20px;
+}
+.badge{
+    font-size: 24px;
+    margin: 0 15px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+}
+.choices button{
+    font-size: 18px;
+    margin: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #28a745;
+    color: white;
+}
+.result{
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: bold;    
+}
+.result span{
+    display: block;
+    margin-top: 10px;
+    font-size: 18px;
+    color: #555;
+}
